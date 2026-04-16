@@ -1,7 +1,7 @@
 import discord
 import os
 
-TOKEN = os.getenv("MTQ5NDQzMzk3ODAyNTc3NTE3Nw.GfwIyB.woGmjQ8T3Fcsa8fuwb5xSaFmBooBo2O7a6SkHY")
+TOKEN = os.getenv("DISCORD_TOKEN")
 
 intents = discord.Intents.default()
 client = discord.Client(intents=intents)
